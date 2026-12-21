@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Tide Vault — escape the lighthouse keeper's study</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0a141a; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="The Tide Vault: a point-and-click escape room. Search the lighthouse keeper's study, chain the clues — plant pot, desk drawer, wall vent, stopped clock, stained glass — and open the vault door's keypad lock, symbol dials and brass padlock."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
